@@ -1,0 +1,13 @@
+patchcore:
+  layers: ["layer2","layer3","layer4"]
+  coreset_fraction: 0.1
+  k: 5
+  resize_long: 512
+differnet:
+  img_size: 224
+  flow_blocks: 8
+  hidden: 512
+data:
+  # default folders (you can choose in the app)
+  normals: data/normals
+  test: data/test
